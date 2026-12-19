@@ -1,9 +1,17 @@
-<!-- Minimalist Animated Tagline (No bulky banner) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=E6EDF3&vCenter=true&width=600&height=34&lines=Building+practical+AI+%26+backend+tools.;Shipping+real-world+MVPs+from+WSL2+%2F+Linux.;PyTorch+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+Computer+Vision." alt="Typing tagline" />
+<!-- Centered Animated Headline (No huge name banner) -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3200&pause=1000&color=E6EDF3&center=true&vCenter=true&width=680&height=42&lines=An+AI+%26+Backend+Builder+Shipping+Real-World+Tools;B.Tech+CSE+(AI)+Undergrad+%40+KIET;PyTorch+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+WSL2+Linux" alt="Animated Headline" />
+</div>
 
-**B.Tech CSE (AI) @ KIET Group of Institutions** &nbsp;·&nbsp; Ghaziabad, India
+---
 
-I build real-world utility projects for Indian users rather than generic CRUD clones — focused on **computer vision**, **FastAPI backends**, and **containerized DevOps** workflows.
+<img align="right" width="245" src="./assets/terminal.svg" alt="Animated terminal" />
+
+### Hey 👋,
+
+*I am a B.Tech CSE (Artificial Intelligence) undergraduate at **KIET Group of Institutions** who prefers building **practical utility tools for India** over generic CRUD clones — exploring **computer vision**, **FastAPI backends**, and **containerized DevOps** from WSL2 (Ubuntu).*
+
+<br/>
 
 <p>
   <a href="mailto:ankushx24x@gmail.com">
@@ -14,6 +22,27 @@ I build real-world utility projects for Indian users rather than generic CRUD cl
   </a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20internships-1f6f43?style=flat-square&labelColor=0d1117" alt="Status" />
 </p>
+
+<br clear="both"/>
+
+---
+
+<div align="center">
+
+### Languages, Frameworks and Tools I use
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,fastapi,pytorch,opencv,mongodb,docker,linux,ubuntu,bash,vim,git,github,vscode&perline=6&theme=dark" alt="Tech stack icons" />
+</a>
+
+<br/><br/>
+
+![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL%20%2F%20PL%2FSQL-161b22?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-161b22?style=flat-square)
+![Vagrant](https://img.shields.io/badge/Vagrant-161b22?style=flat-square&logo=vagrant&logoColor=1868F2)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-161b22?style=flat-square)
+
+</div>
 
 ---
 
@@ -60,45 +89,25 @@ I build real-world utility projects for Indian users rather than generic CRUD cl
 
 ---
 
-### Stack
+<div align="center">
 
-**Languages & Frameworks**
+### Activity & Stats
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
-![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8)
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=Ankushx24&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=6" alt="GitHub Stats" />
+&nbsp;
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankushx24&layout=compact&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d&border_radius=6" alt="Top Languages" />
 
-**Data & Infrastructure**
+<br/><br/>
 
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/WSL2%20%2F%20Ubuntu-161b22?style=flat-square&logo=ubuntu&logoColor=E95420)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
-![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248)
-![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL%20%2F%20PL%2FSQL-161b22?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-161b22?style=flat-square)
-![Vagrant](https://img.shields.io/badge/Vagrant-161b22?style=flat-square&logo=vagrant&logoColor=1868F2)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-161b22?style=flat-square)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankushx24&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=6" alt="GitHub Streak" />
 
----
-
-### Activity
-
-<p align="left">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Ankushx24&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=6" alt="GitHub Stats" />
-  &nbsp;
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankushx24&layout=compact&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d&border_radius=6" alt="Top Languages" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankushx24&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=6" alt="GitHub Streak" />
-</p>
+</div>
 
 <!-- Snake animation (pehle wali .github/workflows/snake.yml run karne ke baad uncomment karein)
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake.svg" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 -->
