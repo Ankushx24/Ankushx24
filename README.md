@@ -1,78 +1,104 @@
-<!-- Animated Waving Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=180&section=header&text=Ankush%20Gupta&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=B.Tech%20CSE%20(AI)%20%E2%80%A2%20AI%2FML%20%7C%20DevOps%20%7C%20Real-World%20Builds&descAlignY=58&descSize=16" width="100%" alt="Ankush Gupta Header" />
+<!-- Minimalist Animated Tagline (No bulky banner) -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=E6EDF3&vCenter=true&width=600&height=34&lines=Building+practical+AI+%26+backend+tools.;Shipping+real-world+MVPs+from+WSL2+%2F+Linux.;PyTorch+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+Computer+Vision." alt="Typing tagline" />
 
-  <!-- Animated Typing Text -->
-  <a href="https://github.com/Ankushx24">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(AI)+Undergrad+%40+KIET;Building+practical+utility+apps+for+India;PyTorch+%E2%80%A2+FastAPI+%E2%80%A2+Docker+%E2%80%A2+WSL2+Linux;Turning+everyday+problems+into+working+MVPs" alt="Typing SVG" />
-  </a>
+**B.Tech CSE (AI) @ KIET Group of Institutions** &nbsp;·&nbsp; Ghaziabad, India
 
-  <br/>
+I build real-world utility projects for Indian users rather than generic CRUD clones — focused on **computer vision**, **FastAPI backends**, and **containerized DevOps** workflows.
 
-  <!-- Contact & Links -->
+<p>
   <a href="mailto:ankushx24x@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ankushx24x%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ankushx24x%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
   </a>
   <a href="https://hub.docker.com/u/ankushx24">
-    <img src="https://img.shields.io/badge/Docker%20Hub-ankushx24-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" />
+    <img src="https://img.shields.io/badge/Docker%20Hub-ankushx24-161b22?style=flat-square&logo=docker&logoColor=2496ED&labelColor=0d1117" alt="Docker Hub" />
   </a>
-  <a href="https://github.com/Ankushx24">
-    <img src="https://img.shields.io/badge/GitHub-Ankushx24-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20internships-1f6f43?style=flat-square&labelColor=0d1117" alt="Status" />
+</p>
 
 ---
 
-### About Me
+### Selected Projects
 
-- B.Tech CSE (Artificial Intelligence) student at **KIET Group of Institutions** (AKTU).
-- I prefer building **real-world Indian utility tools** over generic CRUD clones — shipping fast, usable MVPs from WSL2 (Ubuntu).
-- Currently building **[rail-split-router](https://github.com/Ankushx24/rail-split-router)** and **[zero-trace-print-drop](https://github.com/Ankushx24/zero-trace-print-drop)**.
-- Core interests: **Computer Vision (PyTorch)**, **Backend APIs (FastAPI)**, **Databases (Oracle SQL, MongoDB)**, and **Containerization & DevOps (Docker, Vagrant, Linux)**.
-- Open to **software/AI internships, placements, and interesting collaborations**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Ankushx24/rail-split-router">rail-split-router</a></strong><br/>
+      <sub>Split-quota &amp; delay-aware Indian Railways routing engine MVP.</sub><br/><br/>
+      <code>Python</code> <code>FastAPI</code> <code>pytest</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Ankushx24/zero-trace-print-drop">zero-trace-print-drop</a></strong><br/>
+      <sub>Privacy-first print-shop &amp; campus P2P file drop with QR pairing.</sub><br/><br/>
+      <code>WebSockets</code> <code>JavaScript</code> <code>P2P</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Driver Drowsiness Detection</strong><br/>
+      <sub>Context-aware real-time drowsiness detector trained on the UTA-RLDD dataset.</sub><br/><br/>
+      <code>PyTorch</code> <code>MobileNetV3</code> <code>OpenCV</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://hub.docker.com/u/ankushx24">Employee Performance Analytics</a></strong><br/>
+      <sub>Containerized AI analytics stack published on Docker Hub (<code>hr-analytics-backend</code>).</sub><br/><br/>
+      <code>Docker</code> <code>Python</code> <code>ML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Ankushx24/Digit-Detection">Digit-Detection</a></strong><br/>
+      <sub>Handwritten &amp; printed digit recognition pipeline using deep learning.</sub><br/><br/>
+      <code>Python</code> <code>OpenCV</code> <code>Deep Learning</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Ankushx24/Stock-Market-Analysis">Stock-Market-Analysis</a></strong><br/>
+      <sub>Exploratory data analysis and trend visualisations on stock market datasets.</sub><br/><br/>
+      <code>Jupyter</code> <code>Python</code> <code>EDA</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Featured Projects
+### Stack
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[rail-split-router](https://github.com/Ankushx24/rail-split-router)** | Split-quota & delay-aware Indian Railways routing engine prototype | FastAPI, Python, pytest |
-| **[zero-trace-print-drop](https://github.com/Ankushx24/zero-trace-print-drop)** | Privacy-first print-shop & campus P2P file drop with QR pairing | WebSockets, JS, Node/Web |
-| **Driver Drowsiness Detection** | Context-aware real-time drowsiness detector trained on UTA-RLDD (6,924 images) | PyTorch, MobileNetV3-Small, OpenCV |
-| **Employee Performance Analytics** | Containerized AI analytics app published on [Docker Hub](https://hub.docker.com/u/ankushx24) (`hr-analytics-backend`) | Docker, Python, ML |
-| **[Digit-Detection](https://github.com/Ankushx24/Digit-Detection)** | Handwritten & printed digit recognition pipeline | Python, OpenCV, Deep Learning |
-| **[Stock-Market-Analysis](https://github.com/Ankushx24/Stock-Market-Analysis)** | Exploratory data analysis and trend insights on stock market data | Jupyter, Python, Data Viz |
+**Languages & Frameworks**
 
----
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
+![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8)
 
-### Tech Stack
+**Data & Infrastructure**
 
-**Languages & Core**
-
-![Core Stack](https://skillicons.dev/icons?i=cpp,java,python,fastapi,mongodb,docker,linux,ubuntu,git,github,vscode)
-
-**AI / Data / Infra**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL%20%2F%20PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Vagrant](https://img.shields.io/badge/Vagrant-1868F2?style=flat-square&logo=vagrant&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/WSL2%20%2F%20Ubuntu-161b22?style=flat-square&logo=ubuntu&logoColor=E95420)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
+![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248)
+![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL%20%2F%20PL%2FSQL-161b22?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-161b22?style=flat-square)
+![Vagrant](https://img.shields.io/badge/Vagrant-161b22?style=flat-square&logo=vagrant&logoColor=1868F2)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-161b22?style=flat-square)
 
 ---
 
-### GitHub Stats
+### Activity
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankushx24&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Ankush's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankushx24&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+<p align="left">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Ankushx24&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&border_color=30363d&border_radius=6" alt="GitHub Stats" />
+  &nbsp;
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankushx24&layout=compact&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d&border_radius=6" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankushx24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ankushx24&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=6E7681&border_radius=6" alt="GitHub Streak" />
+</p>
 
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
+<!-- Snake animation (pehle wali .github/workflows/snake.yml run karne ke baad uncomment karein)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Ankushx24/Ankushx24/output/github-contribution-grid-snake.svg" />
+</picture>
+-->
